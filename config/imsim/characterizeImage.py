@@ -39,10 +39,6 @@ if "ext_convolved_ConvolvedFlux" in config.measurement.plugins:
     names = config.measurement.plugins["ext_convolved_ConvolvedFlux"].getAllResultNames()
     config.measureApCorr.allowFailure += names
 
-if "ext_gaap_GaapFlux" in config.measurement.plugins:
-    names = config.measurement.plugins["ext_gaap_GaapFlux"].getAllGaapResultNames()
-    config.measureApCorr.allowFailure += names
-
 # Reduce Chebyshev polynomial order for background fitting (DM-30820);
 # imsim has a constant offset background.
 config.background.approxOrderX = 1
